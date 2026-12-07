@@ -1,14 +1,141 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>業務効率化WEBツール制作｜Freely Production</title><style>
 :root{--p:#f5f4ef;--i:#11110f;--m:#77756e;--l:#cbc9c0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--p);color:var(--i);font-family:"Helvetica Neue","Hiragino Kaku Gothic ProN","Yu Gothic",Arial,sans-serif}a{color:inherit;text-decoration:none}header{display:flex;justify-content:space-between;align-items:center;padding:26px 4vw;border-bottom:1px solid var(--l);gap:20px}header nav{display:flex;gap:24px;font-size:10px;letter-spacing:.15em}.brand{border:1px solid;padding:8px;font-size:13px;font-weight:bold}.hero{padding:110px 4vw 100px;min-height:65vh;display:grid;align-content:center}.eyebrow{font-size:10px;letter-spacing:.2em;color:var(--m);font-weight:600}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(40px,7vw,104px);font-weight:500;letter-spacing:-.06em;line-height:1.15;margin:38px 0}h2{font-size:clamp(28px,4vw,58px);font-weight:500;letter-spacing:-.045em;line-height:1.35;margin-bottom:35px}h3{font-size:clamp(19px,2vw,28px);font-weight:500;line-height:1.5}p,li{font-size:15px;line-height:2;color:#4a4944}.hero p:not(.eyebrow){font-size:clamp(15px,1.6vw,21px)}section.block{margin:0 4vw;padding:100px 0;border-top:1px solid var(--l);display:grid;grid-template-columns:1fr 3fr;gap:5vw}.content{min-width:0}.content>p{max-width:760px}.problems{list-style:none;padding:0;margin:0 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.problems li{border-top:1px solid var(--l);padding:22px 0;display:flex;gap:12px}.problems li:before{content:'+';color:var(--m)}.problems li:nth-last-child(-n+2){border-bottom:1px solid var(--l)}.cases{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:36px 0}.case{display:flex;flex-direction:column;align-items:flex-start;min-width:0}.placeholder{width:100%;aspect-ratio:16/10;background:#eae9e2;border:1px solid var(--l);display:grid;place-items:center;text-align:center;color:var(--m);font-size:12px;padding:20px;margin-bottom:22px}.case p{margin-bottom:18px}.price{font-size:clamp(24px,3vw,40px);font-weight:500;letter-spacing:-.04em;color:var(--i)}.price small{font-size:12px;letter-spacing:0}.caption{font-size:12px;color:var(--m)}.button{background:#171715;color:white;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;padding:17px 22px;font-size:16px;line-height:1.5;border:1px solid #171715;margin:12px 0;max-width:100%}.case .button{margin-top:auto}.button:after{content:'→';font-size:20px}.interview{margin-top:36px;padding-top:32px;border-top:1px solid var(--l)}.buttons{display:flex;gap:14px;flex-wrap:wrap}.steps{list-style:none;padding:0;margin:0 0 32px;border-top:1px solid var(--l)}.steps li{padding:17px 0;border-bottom:1px solid var(--l);display:flex;align-items:center;gap:28px;font-size:17px;color:var(--i)}.steps span{font-size:12px;color:var(--m);font-variant-numeric:tabular-nums}.faq{margin:0}.faq div{padding:25px 0;border-top:1px solid var(--l)}.faq div:last-child{border-bottom:1px solid var(--l)}dt{font-weight:500;font-size:17px;line-height:1.7;margin-bottom:12px}dd{margin:0;font-size:15px;color:#4a4944;line-height:2}.contact{background:#171715;color:var(--p);padding:100px 4vw}.contact h2{font-size:clamp(40px,7vw,100px)}.contact p{color:#c8c6bd}.contact .button{background:var(--p);color:var(--i);border-color:var(--p)}footer{padding:45px 4vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:10px;letter-spacing:.12em}.preview{padding:12px 4vw;border-top:1px solid var(--l);font-size:11px;color:var(--m)}@media(max-width:700px){header{padding:20px}header nav{gap:12px}.hero{padding:80px 20px;min-height:unset}section.block{margin:0 20px;padding:64px 0;grid-template-columns:1fr;gap:20px}.problems,.cases{grid-template-columns:1fr}.problems li:nth-last-child(2){border-bottom:0}.cases{gap:40px}.contact{padding:70px 20px}.button{font-size:15px}.buttons{display:grid}.case .button{width:100%}}
  .portfolio-item{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;border-top:1px solid var(--l);padding:32px 0;align-items:center}.portfolio-media{display:flex;align-items:center;gap:12px;min-width:0}.portfolio-media figure{margin:0;min-width:0;flex:1}.portfolio-media figure.phone{flex:0 0 25%}.portfolio-media img{display:block;width:100%;height:auto;border:1px solid var(--l);background:white}.portfolio-media figcaption{font-size:11px;color:var(--m);margin-top:8px}.portfolio-media figure:not(.loaded) img{display:none}.portfolio-media figure.loaded .fallback{display:none}.fallback{display:grid;place-items:center;min-height:100px;border:1px solid var(--l);padding:10px;font-size:12px;color:var(--m);text-align:center}.portfolio-item h3{margin-bottom:12px}@media(max-width:700px){.portfolio-item{grid-template-columns:1fr;gap:20px}}
-/* OUR STRENGTH */
-.strength-points{margin-top:42px;border-bottom:1px solid var(--l)}.strength-point{border-top:1px solid var(--l);padding:32px 0 36px}.strength-point .eyebrow{font-size:11px;font-weight:600;color:var(--m);margin:0 0 15px}.strength-point h3{font-size:clamp(25px,3.1vw,44px);font-weight:500;letter-spacing:-.035em;line-height:1.35;margin:0 0 18px}.strength-point p:not(.eyebrow){max-width:760px;margin:0;line-height:2}@media(max-width:700px){.strength-points{margin-top:30px}.strength-point{padding:25px 0 28px}.strength-point h3{font-size:clamp(23px,6.2vw,30px)}}
+/* OUR STRENGTH: scoped visual comparison and strengths */
+#our-strength .strength-icon{display:block;width:48px;height:48px;color:#514B43;flex-shrink:0}
+#our-strength .strength-comparison{margin:42px 0;max-width:850px}
+#our-strength .comparison-head,#our-strength .comparison-row,#our-strength .comparison-arrows{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center}
+#our-strength .comparison-head>div:last-child,#our-strength .comparison-arrows>span:last-child{grid-column:3}
+#our-strength .comparison-head{text-align:center;margin-bottom:24px}
+#our-strength .comparison-head .strength-icon{margin:0 auto 18px}
+#our-strength .comparison-head h4{font-size:18px;font-weight:500;margin:0;line-height:1.6}
+#our-strength .comparison-row{align-items:stretch}
+#our-strength .comparison-row p{display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--l);padding:18px 12px;min-height:72px;margin:0;line-height:1.7;color:var(--i)}
+#our-strength .comparison-equal{align-self:center;text-align:center;color:#ab171c;font-size:23px}
+#our-strength .comparison-arrows{text-align:center;color:#514B43;height:34px;font-size:22px}
+#our-strength figcaption{text-align:center;font-size:clamp(18px,2vw,24px);font-weight:500;line-height:1.7;margin-top:28px}
+#our-strength .strength-statement{font-size:clamp(23px,2.8vw,36px);color:var(--i);line-height:1.6;margin:36px 0 0;max-width:none}
+#our-strength .strength-points{margin-top:42px;border-bottom:1px solid var(--l)}
+#our-strength .strength-point{display:grid;grid-template-columns:80px minmax(0,1fr);gap:30px;border-top:1px solid var(--l);padding:36px 0}
+#our-strength .strength-mark{display:flex;flex-direction:column;align-items:center;gap:20px}
+#our-strength .strength-mark span{color:#ab171c;font-size:27px;line-height:1.5}
+#our-strength .strength-point .eyebrow{font-size:11px;margin:0 0 15px}
+#our-strength .strength-point h3{font-size:clamp(25px,3.1vw,44px);letter-spacing:-.035em;line-height:1.35;margin:0 0 18px}
+#our-strength .strength-point p:not(.eyebrow){max-width:760px;margin:0 0 16px}
+#our-strength .strength-point p:last-child{margin-bottom:0}
+@media(max-width:700px){#our-strength .strength-comparison{margin:32px 0}#our-strength .comparison-head,#our-strength .comparison-row,#our-strength .comparison-arrows{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)}#our-strength .comparison-head h4{font-size:15px}#our-strength .comparison-row p{font-size:14px;padding:14px 8px;min-height:78px;overflow-wrap:anywhere}#our-strength .comparison-equal{font-size:18px}#our-strength .strength-point{grid-template-columns:48px minmax(0,1fr);gap:20px;padding:28px 0}#our-strength .strength-point h3{font-size:clamp(23px,6.2vw,30px)}}
 </style><style>.case-image{display:block;width:100%;height:auto;border:1px solid var(--l);margin-bottom:22px}</style><meta name="description" content="紙やExcelの業務を、会社に合うオーダーメイドのWEBツールへ。業務の整理から制作、試用、導入後の操作相談まで、Freely Productionが一緒に考えます。"><link rel="canonical" href="https://freely-production.github.io/webtools.html"><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E7CJ6H26MQ"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-E7CJ6H26MQ');</script><style>[id]{scroll-margin-top:110px}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}</style></head><body id="top"><header><a class="brand" href="index.html">FP / HOME</a><nav><a href="#portfolio">PORTFOLIO</a><a href="#cases">CASE STUDY</a><a href="#workflow">WORKFLOW</a><a href="#contact">CONTACT</a></nav></header><main>
 <section class="hero"><p class="eyebrow">WEB TOOL DEVELOPMENT</p><h1>あなたの会社に、<br>ちょうどいいアプリを。</h1><p>紙やExcelで続けてきた作業を、もっとシンプルに。</p><p>お客様の業務に合わせた、オーダーメイドのWEBツールを制作します。</p></section>
 <section class="block"><p class="eyebrow">01 / PROBLEM</p><div class="content"><h2>こんなお困りごとはありませんか？</h2><ul class="problems"><li>毎日の手作業を、なんとかシステム化したい。</li><li>毎月大量のデータを、効率よくまとめたい。</li><li>社内の情報を、もっとスムーズに共有したい。</li><li>繰り返し行う作業を減らし、時間を有効に使いたい。</li><li>市販のシステムでは、自社の業務にうまく合わない。</li><li>業務を効率化したいけれど、何から始めればいいかわからない。</li></ul><p>当たり前になっている日々の業務にも、仕組みを見直すことで、効率化できることがあります。</p></div></section>
 <section class="block"><p class="eyebrow">02 / OUR APPROACH</p><div class="content"><h2>小さく始めて、<br>必要に応じて育てる。</h2><p>今ある業務のすべてを変える必要はありません。</p><p>これまでの仕事の進め方を大切にしながら、効率化できる部分をWEBツールに置き換えていく。</p><p>まずは必要な機能から始め、実際の運用に合わせて育てていくことも可能です。</p><p>小規模な事業者様にも取り入れやすい、無理のない業務効率化をご提案します。</p></div></section>
-<section class="block"><p class="eyebrow">03 / OUR STRENGTH</p><div class="content"><h2>想いをカタチにする力。</h2><p>フリプロが映像制作の現場で培ってきたのは、お客様のご要望を聞き、整理し、目的に合ったものを形にする力です。</p><div class="strength-points"><article class="strength-point"><p class="eyebrow">01 / LISTENING</p><h3>聞く力・業務を整理する力</h3><p>何を作ればよいのか決まっていなくても構いません。現在の業務やお困りごとをお聞きし、必要な仕組みを一緒に考えます。</p></article><article class="strength-point"><p class="eyebrow">02 / CLARITY</p><h3>制作過程のわかりやすさ</h3><p>必要な機能や制作範囲を整理し、何を作るのか、どのように進めるのかをご確認いただきながら制作します。</p></article><article class="strength-point"><p class="eyebrow">03 / TRUST</p><h3>信頼と安心感</h3><p>実際にお試しいただく期間を設け、操作マニュアルや導入後のサポートを通じて、安心して運用できるようお手伝いします。</p></article></div></div></section>
+<section class="block" id="our-strength"><p class="eyebrow">03 / OUR STRENGTH</p><div class="content">
+<h2>想いをカタチにする力。</h2>
+<h3>なぜ、映像制作会社がWEBツール制作を？</h3>
+<p>企業VP（企業紹介映像）の制作では、お客様の目的や想いをお聞きし、構成・演出を考え、撮影・編集を通じて一つの映像に仕上げていきます。</p>
+<p>業務効率化WEBツールの制作も、その過程はよく似ています。</p>
+<figure class="strength-comparison" aria-label="映像制作とWEBツール制作の工程比較">
+<div class="comparison-head"><div><svg class="strength-icon" data-lucide="clapperboard" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12.296 3.464 3.02 3.956" />
+  <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" />
+  <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+  <path d="m6.18 5.276 3.1 3.899" />
+</svg>
+<h4>映像制作</h4></div><div><svg class="strength-icon" data-lucide="monitor-cog" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17v4" />
+  <path d="m14.305 7.53.923-.382" />
+  <path d="m15.228 4.852-.923-.383" />
+  <path d="m16.852 3.228-.383-.924" />
+  <path d="m16.852 8.772-.383.923" />
+  <path d="m19.148 3.228.383-.924" />
+  <path d="m19.53 9.696-.382-.924" />
+  <path d="m20.772 4.852.924-.383" />
+  <path d="m20.772 7.148.924.383" />
+  <path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7" />
+  <path d="M8 21h8" />
+  <circle cx="18" cy="6" r="3" />
+</svg>
+<h4>WEBツール制作</h4></div></div>
+<div class="comparison-row"><p>目的・意図のヒアリング</p><span class="comparison-equal" aria-label="共通する工程">＝</span><p>業務・課題のヒアリング</p></div>
+<div class="comparison-arrows" aria-hidden="true"><span>↓</span><span>↓</span></div><div class="comparison-row"><p>構成・演出の設計</p><span class="comparison-equal" aria-label="共通する工程">＝</span><p>業務整理・機能設計</p></div>
+<div class="comparison-arrows" aria-hidden="true"><span>↓</span><span>↓</span></div><div class="comparison-row"><p>撮影・編集</p><span class="comparison-equal" aria-label="共通する工程">＝</span><p>設計・開発</p></div>
+<div class="comparison-arrows" aria-hidden="true"><span>↓</span><span>↓</span></div><div class="comparison-row"><p>プレビュー・修正</p><span class="comparison-equal" aria-label="共通する工程">＝</span><p>試用・調整</p></div>
+<div class="comparison-arrows" aria-hidden="true"><span>↓</span><span>↓</span></div><div class="comparison-row"><p>完成・納品</p><span class="comparison-equal" aria-label="共通する工程">＝</span><p>検収・納品</p></div>
+<figcaption>想いを聞き、整理し、カタチにする。</figcaption>
+</figure>
+<p>映像制作の現場で培ってきた、お客様の想いを聞き、整理し、カタチにする力。フリプロはそのノウハウをWEBツール制作にも活かしています。</p>
+<p class="strength-statement">映像制作会社だからこそ、できるWEBツール制作があります。</p>
+<div class="strength-points"><article class="strength-point"><div class="strength-mark"><span>01</span><svg class="strength-icon" data-lucide="messages-square" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+  <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+</svg>
+</div><div><p class="eyebrow">LISTENING</p><h3>聞く力・業務を整理する力</h3><p>映像制作では、お客様が何を伝えたいのかを理解し、構成へと落とし込みます。</p><p>WEBツール制作でも、何を作ればよいのか決まっていなくても構いません。現在の業務やお困りごとをお聞きし、必要な仕組みを一緒に考えます。</p></div></article>
+<article class="strength-point"><div class="strength-mark"><span>02</span><svg class="strength-icon" data-lucide="list-checks" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <path d="m3 7 2 2 4-4" />
+</svg>
+</div><div><p class="eyebrow">CLARITY</p><h3>制作過程のわかりやすさ</h3><p>制作側だけの都合や専門的な知識を前提に進めるのではなく、お客様にも制作の過程をご理解いただくことを大切にしています。</p><p>何を作るのか、どのように進めるのか。制作状況をご確認いただきながら、一つひとつ形にしていきます。</p></div></article>
+<article class="strength-point"><div class="strength-mark"><span>03</span><svg class="strength-icon" data-lucide="handshake" aria-hidden="true" focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" />
+</svg>
+</div><div><p class="eyebrow">TRUST</p><h3>信頼と安心感</h3><p>映像制作では、納品前にプレビューを行い、お客様に仕上がりをご確認いただきます。</p><p>WEBツール制作でも実際にお試しいただく期間を設け、必要な調整を行います。操作マニュアルや導入後のサポートを通じて、安心して運用いただけるようお手伝いします。</p></div></article></div></div></section>
 <section class="block" id="portfolio"><p class="eyebrow">04 / TOOL PORTFOLIO</p><div class="content"><h2>WEBツール制作実績</h2><article class="portfolio-item"><div class="portfolio-media"><figure class=" loaded"><img alt="制作進行チェックボード：PC画面" src="assets/images/legacy-9f10f89d058e.jpg"><figcaption>PC画面</figcaption></figure></div><div><h3>制作進行チェックボード</h3><p>業務の進捗やタスクを一覧で確認し、関係者間で情報を共有するためのWEBツール。</p></div></article><article class="portfolio-item"><div class="portfolio-media"><figure class=" loaded"><img alt="チケットアプリ：管理画面" src="assets/images/legacy-636bbcc89f9f.jpg"><figcaption>管理画面</figcaption></figure><figure class="phone loaded"><img alt="チケットアプリ：スマートフォン画面" src="assets/images/legacy-1c69b8e014dc.jpg"><figcaption>スマートフォン画面</figcaption></figure></div><div><h3>チケットアプリ</h3><p>回数券の残数や利用履歴を管理し、利用者と運営側で確認できるWEBツール。</p></div></article><article class="portfolio-item"><div class="portfolio-media"><figure class=" loaded"><img alt="練習チェッカー：先生側の画面" src="assets/images/legacy-b89217d915a8.jpg"><figcaption>先生側の画面</figcaption></figure><figure class="phone loaded"><img alt="練習チェッカー：家庭側の画面" src="assets/images/legacy-27780c01215b.jpg"><figcaption>家庭側の画面</figcaption></figure></div><div><h3>練習チェッカー</h3><p>日々の練習課題や取り組み状況を確認し、先生と家庭で情報を共有するWEBツール。</p></div></article><p class="caption">掲載画像は実際の画面をもとに、名称・日付・表示内容などを一部変更した掲載用イメージです。</p><a class="button" href="works.html">制作実績をもっと見る</a></div></section>
 <section class="block" id="cases"><p class="eyebrow">05 / CASE STUDY</p><div class="content"><h2>納入事例</h2><h3>M工業株式会社様</h3><p>これまで紙やExcelを中心に行っていた業務を、会社独自の運用に合わせてWEBシステム化しました。</p><div class="cases"><article class="case"><img class="case-image" src="assets/images/10_daily_pc_anonymized.png" alt="作業日報入力画面（匿名加工済み）"><h3>作業日報・残業時間集計WEBツール</h3><p>日々の作業内容の入力から残業時間の集計、月次帳票の出力までを効率化。</p><p class="caption">参考制作価格<br><span class="price">900,000円 <small>（税別）</small></span></p><a class="button" href="cases/daily-report.html">導入事例を詳しく見る</a></article><article class="case"><img class="case-image" src="assets/images/05_order_dashboard.jpg" alt="受注・履行管理ダッシュボード（匿名加工済み）"><h3>受注・履行管理WEBシステム</h3><p>受注情報や業務の進捗を一元管理。複数の担当者で情報を共有できる仕組みを構築しました。</p><p class="caption">参考制作価格<br><span class="price">1,250,000円 <small>（税別）</small></span></p><a class="button" href="cases/order-management.html">導入事例を詳しく見る</a></article></div><p class="caption">※参考制作価格は、同等の仕様で新規制作する場合の目安です。</p><div class="interview"><h3>導入企業インタビュー</h3><p>実際の業務はどのように変わったのか。</p><p>導入の経緯や使い心地について、担当者様にお話を伺いました。</p><a class="button" href="cases/interview.html">導入インタビューを読む</a></div></div></section>
 <section class="block"><p class="eyebrow">06 / PRICE</p><div class="content"><h2>制作費用について</h2><p>WEBツールの制作費用は、必要な機能や利用環境、データの管理方法などによって異なります。</p><p>お客様のご要望を整理し、必要な機能と制作範囲を明確にしたうえで、お見積りをご提示します。</p><p>ご予算に応じて、段階的に機能を追加していく制作方法についてもご相談いただけます。</p><div class="buttons"><a class="button" href="price.html">料金案内を見る</a><a class="button" href="works.html">制作実績を見る</a></div></div></section>
