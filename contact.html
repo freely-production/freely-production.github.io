@@ -47,7 +47,7 @@ footer{flex-wrap:wrap;gap:16px 28px}footer .legal-links{display:flex;flex-wrap:w
 <input type="checkbox" name="botcheck" hidden tabindex="-1" aria-hidden="true" autocomplete="off">
 <div id="input-panel">
 <fieldset class="form-field choices"><legend>ご相談の種別 <span class="required">必須</span></legend>
-<label><input type="radio" name="consultation_type" value="映像編集・映像制作" required>映像編集・映像制作</label>
+<label><input type="radio" name="consultation_type" value="映像編集・映像制作" required>映像編集・映像制作（ショート動画を含む）</label>
 <label><input type="radio" name="consultation_type" value="業務効率化WEBツール制作" required>業務効率化WEBツール制作</label>
 <label><input type="radio" name="consultation_type" value="XDCAM関連" required>XDCAM関連</label>
 <label><input type="radio" name="consultation_type" value="その他のご相談" required>その他のご相談</label>
@@ -68,7 +68,14 @@ footer{flex-wrap:wrap;gap:16px 28px}footer .legal-links{display:flex;flex-wrap:w
 <section id="success-panel" hidden aria-labelledby="success-title"><h2 id="success-title" tabindex="-1">お問い合わせありがとうございます。</h2><p>ご相談内容を受け付けました。<br>内容を確認のうえ、ご入力いただいたメールアドレスへご連絡いたします。</p><a class="contact-button" href="index.html">TOPページへ戻る →</a></section>
 <aside class="direct-contact"><p>メールでの直接のご相談も承ります。</p><a href="mailto:freelypro.freely@gmail.com">freelypro.freely@gmail.com</a></aside>
 </main><footer><span>© FREELY PRODUCTION</span><nav class="legal-links" aria-label="運営者情報"><a href="./business.html">事業者情報</a><a href="./privacy.html">プライバシーポリシー</a></nav></footer>
-<script src="assets/js/contact.js"></script>
+<script>
+if(new URLSearchParams(location.search).get('service')==='short'){
+ const v=document.querySelector('input[value="映像編集・映像制作"]');
+ if(v)v.checked=true;
+ const m=document.getElementById('message');
+ if(m)m.placeholder='ショート動画の用途、希望本数、支給素材の内容、希望納期など、分かる範囲でお知らせください。';
+}
+</script><script src="assets/js/contact.js"></script>
 <!-- Web3Forms Free plan: official shared hCaptcha site key, rendered explicitly. -->
 <script src="https://js.hcaptcha.com/1/api.js?onload=initContactCaptcha&amp;render=explicit&amp;recaptchacompat=off&amp;hl=ja" async defer></script>
 </body></html>

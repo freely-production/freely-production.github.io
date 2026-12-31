@@ -27,13 +27,83 @@
 #video-guide .no{float:left;margin-right:20px}
 #video-guide .detail-link{font-size:14px;gap:6px;padding:18px 12px}
 }
-</style><meta name="description" content="Freely Productionは川崎を拠点とする映像編集・業務効率化WEBツール制作事業者です。放送番組編集・MA・XDCAM納品から、計算や進捗管理の手間を減らすシンプルなWEBツールのオーダーメイド制作まで対応します。"><link rel="canonical" href="https://freely-production.github.io/"><!-- Google tag (gtag.js) -->
+.fp-flow{display:flex;justify-content:space-between;list-style:none;margin:26px 0 6px;padding:0;gap:12px}
+.fp-flow li{flex:1;text-align:center;position:relative;font-size:14px;letter-spacing:.03em}
+.fp-flow svg{display:block;margin:0 auto 9px;width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linejoin:round;stroke-linecap:round}
+.fp-flow li+li:before{content:"";width:7px;height:7px;transform:rotate(45deg);border-top:1px solid;border-right:1px solid;position:absolute;top:15px;left:-11px;color:var(--m)}
+.fp-jump{display:inline-block;border-bottom:1px solid;margin-top:.6em;font-size:14px;color:var(--i)}
+.fp-jump:hover,.fp-terms:hover{color:var(--a)}
+#short-video{margin:0;padding:76px 0;border-bottom:1px solid;line-height:1.9;scroll-margin-top:76px}
+#short-video .eyebrow{font-size:11px;margin:0 0 14px;color:#595750}
+#short-video h3{font-size:clamp(30px,3.6vw,60px);letter-spacing:-.04em;line-height:1.32;font-weight:500;margin:0 0 24px;text-wrap:balance}
+.fp-grid{display:grid;grid-template-columns:1.19fr 1fr;align-items:start;gap:5vw;margin-top:37px}
+.fp-reels{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,1vw,18px)}
+.fp-visual{margin:0}
+
+
+
+
+
+
+.fp-visual figcaption{font-size:12px;color:#615e55;margin-top:12px}
+.fp-plans{font-size:14px}
+.fp-lead{font-size:clamp(15px,1.2vw,19px);margin:0;line-height:1.95}
+.fp-plan{border-top:1px solid var(--l);padding:17px 0 20px}
+.fp-plan p{margin:7px 0 0}
+.fp-plan b{font-size:19px;font-weight:500}
+.fp-price{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;justify-content:space-between;line-height:1.35}
+.fp-price strong{font:500 clamp(24px,2.1vw,36px) Arial,sans-serif;letter-spacing:-.025em}
+.fp-price small{font:400 13px sans-serif;margin-left:5px}
+.fp-fine{color:#57564e;font-size:13px}
+.fp-more{margin:36px 0 0;border-top:1px solid}
+.fp-more details{border-bottom:1px solid var(--l);font-size:14px}
+.fp-more summary{cursor:pointer;padding:16px 2px;list-style:none;display:flex;align-items:center;justify-content:space-between;font-size:16px}
+.fp-more summary::-webkit-details-marker{display:none}
+.fp-more summary:after{content:"＋";font-size:18px}
+.fp-more details[open] summary:after{content:"−"}
+.fp-more details p{margin:0 0 18px;max-width:54em}
+.fp-bottom{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.fp-terms{font-size:14px;text-decoration:underline;text-underline-offset:5px;margin-top:25px}
+@media(max-width:950px){
+.fp-grid{grid-template-columns:1fr;gap:24px}
+.fp-visual{width:100%;max-width:580px;margin:auto}
+
+
+#short-video{padding:52px 0}
+#short-video h3{font-size:clamp(21px,6.5vw,34px)}
+.fp-more{margin-top:14px}
+.fp-more summary{font-size:15px}
+.fp-plan b{font-size:16px}
+.fp-price strong{font-size:22px}
+.fp-flow li{font-size:12px}
+}
+@media(max-width:450px){.fp-flow{display:grid;grid-template-columns:1fr 1fr;gap:18px 0}.fp-flow li:nth-child(3):before{display:none}.fp-flow li{font-size:13px}.fp-price{gap:6px}}
+.fp-frame{container-type:inline-size;position:relative;aspect-ratio:9/16;isolation:isolate;overflow:hidden;color:white;font-family:"Hiragino Kaku Gothic ProN","Noto Sans CJK JP",sans-serif}
+.fp-frame:before,.fp-frame:after{content:"";position:absolute;inset:0;z-index:-1}
+.fp-frame:before{background:url('assets/images/fp-reels.webp') .27% center/304% auto no-repeat;filter:brightness(1.17) saturate(.86)}
+.fp-frame:first-child:after{background:linear-gradient(145deg,#70d5ff24,transparent 55%,#09689870)}
+.fp-voice{position:absolute;bottom:15%;left:6%;color:#123655;font-size:11.3cqw;font-weight:800;line-height:1.45}
+.fp-voice b,.fp-voice small{position:relative;display:table;padding:0 .45em;white-space:nowrap}
+.fp-voice small{font-size:5.3cqw;letter-spacing:.11em;padding:.23em .85em;color:#fff;margin-bottom:.7em;font-weight:bold}
+.fp-voice b:before,.fp-voice small:before{content:"";position:absolute;inset:0;background:white;transform:rotate(-4deg);z-index:-1}
+.fp-voice small:before{background:#006baa}
+.fp-voice b+b{margin:.24em 0 0 .66em;color:#006baa}
+.fp-frame:nth-child(2):before{background-position:center}
+.fp-frame:nth-child(2):after{background:linear-gradient(transparent 49%,#241408d9)}
+.fp-scent{position:absolute;bottom:12%;width:100%;text-align:center;font:500 9cqw/1.96 "Yu Mincho","Noto Serif CJK JP",serif;letter-spacing:.11em;color:#fff4df}
+.fp-scent:before{content:"";display:block;position:absolute;top:50%;left:8%;width:84%;height:max(1px,.65cqw);transform:translateY(-50%);background:linear-gradient(90deg,transparent,#d9c292 23%,#fff9ea 50%,#d9c292 77%,transparent)}
+.fp-scent span{display:block;transform:skewX(-12deg)}
+.fp-frame:last-child:before{background-position:99.73% center;filter:grayscale(1) contrast(1.18)}
+.fp-frame:last-child:after{background:linear-gradient(90deg,#001421d9,transparent 69%),linear-gradient(transparent 65%,#05172088)}
+.fp-craft{position:absolute;left:7%;top:10%;writing-mode:vertical-rl;font-size:13.8cqw;font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;line-height:1.16;font-weight:700;letter-spacing:.05em;text-shadow:0 1px 5px #0006}
+.fp-craft b{display:block;margin-top:2.9em;color:#ffcb38}
+</style><meta name="description" content="Freely Productionは川崎を拠点とする映像編集・業務効率化WEBツール制作事業者です。放送番組編集・MA・企業向けショート動画制作・XDCAM納品から、計算や進捗管理の手間を減らすシンプルなWEBツールのオーダーメイド制作まで対応します。"><link rel="canonical" href="https://freely-production.github.io/"><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E7CJ6H26MQ"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-E7CJ6H26MQ');</script><style>[id]{scroll-margin-top:110px}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .contact h2 span{display:inline-block;white-space:nowrap}.contact-direct{font-size:14px;line-height:2;margin-top:28px}.contact-direct a{display:inline-block;min-height:44px;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
 </style></head><body><header class="head"><a href="#top" class="home"><b>FP</b><span>/ HOME</span></a><nav><a href="#service">SERVICE</a><a href="#works">WORKS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav></header><main>
 <section id="top" class="hero"><div class="meta"><span>VIDEO EDITING / PRODUCTION</span><span>KAWASAKI — TOKYO</span></div><div class="logo asset loaded"><img alt="Freely Production" src="assets/images/legacy-73816102e4ed.png"></div><div class="hero-visual asset loaded"><img alt="映像編集スタジオのイメージ" src="assets/images/legacy-9d10885f15f0.jpg"></div><div class="hero-bottom"><h1>映像を、<br>伝わるカタチへ。</h1><p>EDIT. CREATE. DELIVER.</p></div></section>
-<section id="service" class="section"><div class="sh"><p>SERVICE</p><h2>できること</h2></div><div class="services"><article class="service"><span class="no">01</span><div><p class="eyebrow">VIDEO PRODUCTION</p><h3><a class="service-detail-link" href="#strength">映像制作・編集</a></h3></div><div><p>放送・番組編集、企業映像、WEB・SNS向け映像。</p><p>放送用完パケから企業PV、商品・サービス紹介、ショート動画や既存映像の再編集まで対応します。</p><p class="note">動画コンテンツを活用したSNS運用サポートもご相談いただけます。</p></div></article><article class="service"><span class="no">02</span><div><p class="eyebrow">WEB TOOLS</p><h3><a class="service-detail-link" href="#webtools">業務効率化<br>WEBツール制作</a></h3></div><div><p><strong>「あったら便利」を、あなた仕様に。</strong></p><p>面倒な計算や日々のチェック、進捗管理など。お客様の仕事に合わせた、シンプルで使いやすいオリジナルWEBツールを制作します。</p></div></article><article class="service"><span class="no">03</span><div><p class="eyebrow">XDCAM COPY / OUTPUT</p><h3><a class="service-detail-link" href="xdcam/">XDCAMコピー・<br>書き出し</a></h3></div><div><p>MXF・MOV等の完成データからXDCAMへの書き出し、XDCAMからHDD・SSDへのデータコピーに対応。少量のご依頼も承ります。</p></div></article></div></section>
-<section id="strength" class="strength"><p class="eyebrow">POST PRODUCTION</p><h2>まるで自社内の<br>ポスプロー</h2><div class="strength-copy"><p>コンパクトな制作体制のポストプロダクションです。<br>番組編集・MAから納品までお任せください。</p><div class="online-note"><p class="eyebrow">ONLINE WORKFLOW</p><h4>編集作業はオンラインで完結します。</h4><p>素材やオフラインデータをお預かりし、編集作業を進めます。データの受け渡しや確認、修正のやり取りは、メール・電話などを中心にオンラインで対応。場所を問わずご依頼いただけます。</p><p class="online-caution">※編集作業への立会いには対応しておりません。</p></div></div></section>
+<section id="service" class="section"><div class="sh"><p>SERVICE</p><h2>できること</h2></div><div class="services"><article class="service"><span class="no">01</span><div><p class="eyebrow">VIDEO PRODUCTION</p><h3><a class="service-detail-link" href="#strength">映像制作・編集</a></h3></div><div><p>放送・番組編集、企業映像、WEB・SNS向け映像。</p><p>放送用完パケから企業PV、商品・サービス紹介、ショート動画や既存映像の再編集まで対応します。</p><p class="note"><a class="fp-jump" href="#short-video">企業向けショート動画のプラン・料金 →</a></p></div></article><article class="service"><span class="no">02</span><div><p class="eyebrow">WEB TOOLS</p><h3><a class="service-detail-link" href="#webtools">業務効率化<br>WEBツール制作</a></h3></div><div><p><strong>「あったら便利」を、あなた仕様に。</strong></p><p>面倒な計算や日々のチェック、進捗管理など。お客様の仕事に合わせた、シンプルで使いやすいオリジナルWEBツールを制作します。</p></div></article><article class="service"><span class="no">03</span><div><p class="eyebrow">XDCAM COPY / OUTPUT</p><h3><a class="service-detail-link" href="xdcam/">XDCAMコピー・<br>書き出し</a></h3></div><div><p>MXF・MOV等の完成データからXDCAMへの書き出し、XDCAMからHDD・SSDへのデータコピーに対応。少量のご依頼も承ります。</p></div></article></div></section>
+<section id="strength" class="strength"><p class="eyebrow">POST PRODUCTION</p><h2>まるで自社内の<br>ポスプロー</h2><div class="strength-copy"><p>コンパクトな制作体制のポストプロダクションです。<br>番組編集・MAから納品までお任せください。</p><div class="online-note"><p class="eyebrow">ONLINE WORKFLOW</p><h4>編集作業はオンラインで完結します。</h4><p>データの受け渡しや確認、修正のやり取りは、メール・電話などを中心にオンラインで対応。場所を問わずご依頼いただけます。</p><ol class="fp-flow" aria-label="編集の流れ"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10V5H12L15 8H29V27H3ZM3 12H29M16 14V24M12 20L16 24L20 20"/></svg><small>01</small> 素材のお預かり</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 5H29V27H3ZM3 11H29M9 5L6 11M17 5L14 11M25 5L22 11M13 15L20 19L13 23Z"/></svg><small>02</small> 編集・仕上げ</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4H29V24H14L7 29V24H3ZM10 14L14 18L22 10"/></svg><small>03</small> ご確認・修正</li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15V27H28V15M16 21V4M10 10L16 4L22 10"/></svg><small>04</small> 納品</li></ol><p class="online-caution">※編集作業への立会いには対応しておりません。</p></div></div></section>
 <section id="video-guide" class="section">
 <div class="sh"><p>PRICE &amp; SERVICE GUIDE</p><h2>映像編集・制作のご案内</h2></div>
 <div class="services">
@@ -60,12 +130,39 @@
 <p>撮影は基本業務に含まれておりません。</p>
 <p>撮影をご希望の場合は、撮影スタッフ・機材の手配も含め、別途お見積もりいたします。</p>
 </div></article>
-<p class="tax">掲載価格はすべて税別です。</p>
+<p class="tax">上記01〜03の掲載価格は税別です。</p>
+<article id="short-video" aria-labelledby="fp-title">
+<p class="eyebrow" lang="en">SHORT VIDEO PRODUCTION</p>
+<h3 id="fp-title">企業向けショート動画制作</h3>
+<p class="fp-lead">お手持ちの写真や動画から、社員の声、商品の魅力、仕事の現場を伝える短い映像をつくります。<br>InstagramリールやYouTubeショートに。1本から、全10本のシリーズまで承ります。</p>
+<div class="fp-grid"><figure class="fp-visual">
+<div class="fp-reels" role="img" aria-label="縦型動画の表紙例。設計の仕事を語る社員、香水の商品紹介、金属を加工する職人。">
+<div class="fp-frame"><div class="fp-voice"><small>社員インタビュー</small><b>私が、設計を</b><b>選んだ理由。</b></div></div>
+<div class="fp-frame"><div class="fp-scent"><span>光をまとう、</span><span>朝の香り。</span></div></div>
+<div class="fp-frame"><div class="fp-craft">精度を生む<b>職人の目。</b></div></div>
+</div><figcaption>社員インタビュー・商品紹介・技術紹介の制作イメージ（AI生成画像）</figcaption></figure>
+<div class="fp-plans">
+<div class="fp-plan"><div class="fp-price"><b>単発制作</b><strong>22,000<small>円〜／1本</small></strong></div>
+<p>新商品のご案内やイベントの告知に。伝えたい内容や雰囲気を伺い、構成から編集までお任せいただけます。</p></div>
+<div class="fp-plan"><div class="fp-price"><b>シリーズ制作</b><strong>198,000<small>円〜／全10本</small></strong></div>
+<p>採用広報や企業紹介、イベントに向けた継続的な発信に。最初の打ち合わせで全10回のテーマと順番を決め、どの回から見ても伝わるように仕上げます。</p>
+<p>同一シリーズの追加は1本14,300円〜。新シリーズのご依頼には、内容に応じたリピーター特典をご用意しています。</p></div>
+<div class="fp-fine">参考制作価格（税込）｜素材支給・各60秒以内・<span style="white-space:nowrap">縦型フルHD</span><br>上記の本編集の最低受注金額は適用されません。<br>動画データを納品します。投稿・SNS運用代行は含みません。</div></div></div>
+<div class="fp-more">
+<details><summary>制作内容とご確認の流れ</summary><p>カット編集、話し声のフルテロップ、BGM・効果音、音量調整を含みます。単発は簡易構成込みで、編集後の初稿をご確認いただきます。シリーズは全体の企画・構成・演出費込み。構成一覧を共有し、第1回のデザインやテンポをご確認いただいてから、残り9本を制作します。</p></details>
+<details><summary>ご用意いただく動画・写真</summary><p>単発は動画合計10分・写真30枚まで、全10本では動画合計100分・写真300枚まで。スマホでの撮影素材もご利用いただけます。4K素材の受け入れは無料です。アップロードや再送のご負担を軽減するため、長時間の4K素材は1ファイル10分程度に分けることをおすすめします。</p><p>話し声の収録には外付けマイクをおすすめします。聞き取りにくい箇所は字幕で補い、判別できない内容は確認をお願いします。画質・音質によっては追加素材や再撮影をお願いする場合があります。素材量の超過や素材調達、スマートフォンでの出張撮影（対応地域限定）は別途ご相談ください。</p></details>
+<details><summary>納品形式と4K対応</summary><p>縦型9：16のMP4で納品します。標準はフルHD（1080×1920）。4K納品（2160×3840）は基本制作料金の2倍で、単発44,000円〜、全10本396,000円〜（税込）です。他の形式はご相談ください。</p></details>
+<details><summary>納期とお急ぎの場合</summary><p>素材が揃い、制作内容が確定してから、単発は3〜5営業日、シリーズの第1回は7〜10営業日が初稿の目安です。全体の納期と一括・分割納品はご相談のうえ決定します。</p><p>特急対応は受注状況により承ります。単発は通常料金の30〜50％増が目安です。シリーズの特急料金は個別にお見積もりします。</p></details>
+<details><summary>修正と追加料金</summary><p>各動画1回まで基本料金に含みます。修正点はまとめてお知らせください。2回目以降は1本・1回につき3,300円（税込）。大幅な構成変更や素材の追加・差し替えは別途お見積もりします。弊社の作業ミスは無償で修正し、回数に含めません。</p></details>
+<details><summary>BGM・効果音の選定</summary><p>弊社のオリジナル楽曲を含め、用途に合う利用許諾を得た音源から選定します。弊社選曲は基本料金に含まれます。ご指定の音源は使用条件を確認し、新たなライセンス購入が必要な場合は事前にご了承いただいたうえで実費を申し受けます。</p></details>
+</div><div class="fp-bottom"><a class="fp-terms" href="terms.html#short-terms">シリーズのお支払い・途中終了について</a><a class="detail-link" href="contact.html?service=short">ショート動画のご相談<span class="cta-arrow" aria-hidden="true">→</span></a></div>
+</article>
+
 <article class="service"><span class="no"></span><div><p class="eyebrow">POST PRODUCTION POLICY</p><h3>編集・制作業務について</h3></div><div>
 <p>フリプロでは、放送番組編集で培った技術と経験を活かし、ポストプロダクションとしての業務体制を基本としています。</p>
-<p>編集作業は、ご支給いただいた素材・原稿・編集指示に基づいて行います。</p>
+<p>通常の本編集は、ご支給いただいた素材・原稿・編集指示に基づいて行います。</p>
 <p>テロップの内容・表記の確認、および完成映像の最終確認・承認は、クライアント様または制作ご担当者様の責任において行っていただきます。</p>
-<p>演出・構成等の制作業務をご希望の場合は、編集業務とは別にお引き受けいたします。</p>
+<p>ショート動画プランに含まれる範囲を除き、演出・構成等の制作業務は、編集業務とは別にお引き受けいたします。</p>
 <a class="detail-link" href="contact.html">映像編集・制作についてのご相談<span class="cta-arrow" aria-hidden="true">→</span></a>
 </div></article>
 </div></section>
